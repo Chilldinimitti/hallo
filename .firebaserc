@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "projekt-1234567890",
+    "start": "projekt-1234567890"
+  },
+  "targets": {},
+  "etags": {}
+}
